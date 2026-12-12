@@ -82,4 +82,4 @@ POST /clients/1/visits
 
 ## Дополнительная документация
 
-[Архитектура и реализация](docs/implementation.md)
+[Архитектура и реализация](docs/About.md)
