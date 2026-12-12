@@ -75,3 +75,11 @@ POST /clients/1/memberships
 ### Регистрация посещения
 
 POST /clients/1/visits
+
+## ER-диаграмма базы данных
+
+![ER-диаграмма](docs/er-diagram.jpeg)
+
+## Дополнительная документация
+
+[Архитектура и реализация](docs/implementation.md)
