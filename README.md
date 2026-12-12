@@ -78,7 +78,7 @@ POST /clients/1/visits
 
 ## ER-диаграмма базы данных
 
-![ER-диаграмма](docs/er-diagram.jpeg)
+![ER-диаграмма](docs/IMG_2627.jpeg)
 
 ## Дополнительная документация
 
